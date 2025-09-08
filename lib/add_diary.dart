@@ -40,8 +40,7 @@ class _AddDiaryScreenState extends State<AddDiaryScreen> {
                 height: 1.2,
               ),
             ),
-            const SizedBox(height: 40),
-
+            const SizedBox(height: 40), //sized box
             // Date Selector
             _buildSelectableCard(
               onTap: () => _selectDate(context),
